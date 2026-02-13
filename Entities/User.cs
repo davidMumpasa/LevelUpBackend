@@ -54,6 +54,6 @@ namespace LevelUpBackend.Entities
         public virtual ICollection<Goal> Goals { get; set; } = new List<Goal>();
         public virtual ICollection<DailyLog> DailyLogs { get; set; } = new List<DailyLog>();
         public virtual ICollection<UserAchievement> UserAchievements { get; set; } = new List<UserAchievement>();
-        public virtual UserProgress? UserProgress { get; set; } // Nullable
-    }
+        public virtual UserProgress? UserProgress { get; set; } 
+    }     //
 }

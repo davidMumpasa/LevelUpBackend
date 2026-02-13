@@ -163,3 +163,4 @@ C:\Users\Lenovo\Documents\projects\FamillyTreeBackendApp\LevelUp\LevelUpBackend\
 C:\Users\Lenovo\Documents\projects\FamillyTreeBackendApp\LevelUp\LevelUpBackend\obj\Debug\net9.0\LevelUpBackend.pdb
 C:\Users\Lenovo\Documents\projects\FamillyTreeBackendApp\LevelUp\LevelUpBackend\obj\Debug\net9.0\LevelUpBackend.genruntimeconfig.cache
 C:\Users\Lenovo\Documents\projects\FamillyTreeBackendApp\LevelUp\LevelUpBackend\obj\Debug\net9.0\ref\LevelUpBackend.dll
+C:\Users\Lenovo\Documents\projects\FamillyTreeBackendApp\LevelUp\LevelUpBackend\obj\Debug\net9.0\LevelUpBackend.sourcelink.json

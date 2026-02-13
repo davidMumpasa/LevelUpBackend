@@ -2,6 +2,8 @@ using System;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 using Microsoft.EntityFrameworkCore;
+using System.Text.Json.Serialization;
+
 
 namespace LevelUpBackend.Entities
 {
@@ -33,6 +35,7 @@ namespace LevelUpBackend.Entities
         public DateTime LastUpdated { get; set; } = DateTime.UtcNow;
 
         // Navigation Properties
+        [JsonIgnore]
         public virtual User User { get; set; }
     }
 }

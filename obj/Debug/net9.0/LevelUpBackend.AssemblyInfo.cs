@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LevelUpBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54f780d8ea3a327cbd76fe2fae81e52fa62f5d23")]
 [assembly: System.Reflection.AssemblyProductAttribute("LevelUpBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LevelUpBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
